@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090d17">
+<meta name="description" content="G — همراه شخصی تمرین مهارت‌های ERP و مدیریت چرخه وسواس">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>G — Break the Loop</title>
+<style>
+:root{color-scheme:dark;--bg:#090d17;--panel:#111a2a;--panel2:#172338;--line:#26344a;--text:#eef3fb;--muted:#9baac0;--green:#55d6a0;--blue:#78a9ff;--purple:#b69cff;--red:#ff8d96;--gold:#f0c879}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1a2b46 0,transparent 45%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:760px;margin:auto;padding:env(safe-area-inset-top) 16px calc(90px + env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 2px 16px}.brand{font-weight:900;font-size:30px;letter-spacing:1px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:3px;margin-top:-8px}.pill{border:1px solid var(--line);border-radius:99px;padding:5px 11px;color:var(--muted);font-size:12px}
+h1,h2,h3,p{margin-top:0}h1{font-size:25px;line-height:1.35;margin-bottom:8px}h2{font-size:19px;margin-bottom:8px}h3{font-size:15px;margin-bottom:5px}.muted{color:var(--muted)}.small{font-size:12px}.hero{background:linear-gradient(135deg,#172b43,#111a2a 65%,#1b2040);border:1px solid #2b4261;border-radius:22px;padding:20px;margin:6px 0 16px;box-shadow:0 16px 45px #0005}.hero p{color:#c3d0e3;margin-bottom:0}.eyebrow{font-size:11px;color:#a8c6ed;letter-spacing:1px;font-weight:700}.card{background:linear-gradient(180deg,#121d2e,#101827);border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.gauge{font-size:34px;font-weight:850;color:var(--green);line-height:1}.slots{display:flex;gap:7px;margin:12px 0}.slot{height:7px;border-radius:9px;background:#344258;flex:1}.slot.used{background:var(--green)}
+.btn{border:0;border-radius:13px;padding:12px 15px;background:var(--green);color:#07150f;font-weight:800;width:100%;margin-top:8px}.btn.secondary{background:#23334b;color:var(--text);border:1px solid #344a68}.btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}.btn.danger{background:#4b2630;color:#ffdbe0;border:1px solid #79414a}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.inline{width:auto;margin:0;padding:8px 12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat{background:#0e1725;border:1px solid var(--line);border-radius:14px;padding:13px}.stat b{font-size:23px;display:block}.section{margin:22px 0 8px}.task{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid #26344a}.task:last-child{border:0}.task input{width:20px;height:20px;accent-color:var(--green);margin-top:4px}.task strong{display:block}.task span{font-size:12px;color:var(--muted)}.bar{height:8px;background:#27364c;border-radius:10px;overflow:hidden}.bar i{height:100%;display:block;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:10px}.nav{position:fixed;bottom:0;left:0;right:0;background:#0b1220ee;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:center;gap:2px;padding:8px 5px calc(8px + env(safe-area-inset-bottom));z-index:5}.nav button{flex:1;max-width:145px;background:transparent;border:0;color:var(--muted);font-size:11px;padding:7px 2px;border-radius:12px}.nav button.active{background:#1c2b41;color:var(--green)}.nav b{display:block;font-size:18px}.view{display:none}.view.active{display:block}.notice{border-right:3px solid var(--gold);background:#292419;padding:12px;border-radius:10px;color:#f2dfb5;font-size:12px;margin:12px 0}.good{border-right:3px solid var(--green);background:#10271f;padding:12px;border-radius:10px;color:#c5f4df;font-size:13px}.field{width:100%;background:#0b1422;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--text);margin:6px 0 12px}.range{width:100%;accent-color:var(--green)}.choice{display:block;background:#0d1726;border:1px solid var(--line);padding:12px;border-radius:12px;margin:8px 0}.choice input{accent-color:var(--green);margin-left:8px}.tag{font-size:10px;padding:3px 8px;border-radius:20px;background:#21334c;color:#bcd4f5}.exercise{border:1px solid var(--line);background:#0e1725;border-radius:14px;padding:13px;margin:9px 0}.exercise p{color:var(--muted);font-size:13px;margin:4px 0 9px}.footer{color:#73839b;font-size:11px;text-align:center;padding:20px 4px}.hidden{display:none!important}
+@media(min-width:650px){.app{padding-left:24px;padding-right:24px}.hero{padding:26px}.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="app">
+<header><div class="brand">G.<small>BREAK THE LOOP</small></div><span class="pill" id="dateLabel">همراه روزانه</span></header>
+
+<section id="home" class="view active">
+<div class="hero"><div class="eyebrow">یک یادآوری برای امروز</div><h1>لازم نیست همه‌چیز را حل کنی.</h1><p>می‌توانی با وجود شک و اضطراب، به زندگی‌ای که برایت مهم است برگردی.</p></div>
+<div class="card">
+ <div class="row"><div><div class="eyebrow">فرصت‌های تمرین G</div><div class="muted small">سه نشانه اختیاری در روز</div></div><div class="gauge" id="remaining">۳</div></div>
+ <div class="slots" id="slots"><i class="slot"></i><i class="slot"></i><i class="slot"></i></div>
+ <button class="btn" id="gButton">G — متوجه چرخه شدم</button>
+ <p class="muted small" style="margin:10px 0 0">G فکر را حذف نمی‌کند و تضمین آرامش نیست؛ فقط یادآور انتخاب رفتار متفاوت است. حتی بدون G هم می‌توانی بررسی را رها کنی.</p>
+ <div id="gMessage" class="good hidden" style="margin-top:12px">G ثبت شد. شاید جواب را ندانم؛ لازم نیست الان حلش کنم. به کاری که برایم مهم است برمی‌گردم.</div>
+</div>
+<div class="grid">
+ <div class="stat"><span class="muted small">تمرین‌های امروز</span><b id="taskCount">۰/۵</b><span class="muted small">رفتارهای ارزشمند</span></div>
+ <div class="stat"><span class="muted small">روزهای برنامه</span><b id="dayCount">۱</b><span class="muted small">از ۳۰ روز</span></div>
+ <div class="stat"><span class="muted small">ثبت‌های G</span><b id="gTotal">۰</b><span class="muted small">در کل</span></div>
+ <div class="stat"><span class="muted small">روزهای فعال</span><b id="activeDays">۰</b><span class="muted small">روز با تمرین</span></div>
+</div>
+<div class="section"><h2>تمرین‌های کوچک امروز</h2><p class="muted small">موفقیت یعنی انتخاب رفتار سالم، نه صفر شدن اضطراب.</p></div>
+<div class="card" id="dailyTasks"></div>
+<div class="notice">اگر استفاده از G خودش به اجبار تبدیل شد—مثلاً حس کردی باید دقیقاً سه بار بزنی یا بدون آن نمی‌توانی ادامه بدهی—چند روز دکمه را کنار بگذار. هدف، آزادی از آیین‌هاست نه ساختن آیین تازه.</div>
+</section>
+
+<section id="erp" class="view">
+<div class="hero"><div class="eyebrow">مهارت‌آموزی</div><h1>مرکز تمرین ERP</h1><p>مواجهه تدریجی با عدم قطعیت و جلوگیری از پاسخ وسواسی؛ بدون تلاش برای خنثی‌سازی فکر.</p></div>
+<div class="notice">تمرین‌ها برای موقعیت‌های روزمره و کم‌خطر طراحی شده‌اند. برای مواجهه با ترس‌های شدید، آسیب‌زا یا تجربه‌های ادراکی نگران‌کننده، برنامه را با درمانگر آشنا با ERP تنظیم کن.</div>
+<div id="exerciseList"></div>
+<div class="card"><h2>تمرین شخصی من</h2><label class="muted small" for="myValue">ارزش یا کاری که می‌خواهم به آن برگردم</label><input class="field" id="myValue" maxlength="100" placeholder="مثلاً درس، خانواده، ورزش..."><label class="muted small" for="myPractice">تمرین انتخابی</label><select class="field" id="myPractice"><option>اجازه دادن به شک بدون جواب دادن</option><option>انجام ندادن بررسی تکراری</option><option>نپرسیدن برای اطمینان‌گرفتن</option><option>ادامه فعالیت با وجود اضطراب</option></select><button class="btn" id="savePractice">ذخیره تمرین امروز</button><div id="practiceSaved" class="muted small"></div></div>
+</section>
+
+<section id="plan" class="view">
+<div class="hero"><div class="eyebrow">مسیر تدریجی</div><h1>برنامه ۳۰ روزه</h1><p>قرار نیست هر روز عالی باشد. استمرار و برگشتن به مسیر مهم‌تر از کمال‌گرایی است.</p></div>
+<div class="card"><div class="row"><b>پیشرفت برنامه</b><span id="planPct" class="tag">۰٪</span></div><div class="bar" style="margin:12px 0"><i id="planBar" style="width:0%"></i></div><p class="muted small" id="planText">روز اول مسیر</p></div>
+<div id="planList"></div>
+</section>
+
+<section id="insights" class="view">
+<div class="hero"><div class="eyebrow">بدون قضاوت</div><h1>گزارش پیشرفت</h1><p>پیشرفت را با رفتارهای انتخابی می‌سنجیم، نه با تعداد افکار یا شدت اضطراب.</p></div>
+<div class="grid">
+ <div class="stat"><span class="muted small">کل تمرین‌های G</span><b id="insG">۰</b></div>
+ <div class="stat"><span class="muted small">روزهای دارای تمرین</span><b id="insDays">۰</b></div>
+ <div class="stat"><span class="muted small">تمرین‌های تیک‌خورده</span><b id="insTasks">۰</b></div>
+ <div class="stat"><span class="muted small">روز برنامه</span><b id="insPlan">۱</b></div>
+</div>
+<div class="card"><h2>یادآوری پیشرفت</h2><p>حتی اگر اضطراب کم نشده باشد، انجام ندادن اجبار و برگشتن به زندگی یک موفقیت واقعی است.</p><div class="good">یک روز سخت، تمام پیشرفت‌های قبلی را پاک نمی‌کند.</div></div>
+<div class="card"><h2>حریم خصوصی و پشتیبان</h2><p class="muted small">اطلاعات در حافظه مرورگر همین دستگاه ذخیره می‌شود. پاک‌کردن داده‌های مرورگر ممکن است آن‌ها را حذف کند.</p><button class="btn secondary" id="exportData">دریافت فایل پشتیبان</button><label class="btn secondary" for="importFile" style="display:block;text-align:center;cursor:pointer">بازیابی پشتیبان</label><input id="importFile" type="file" accept="application/json" class="hidden"><button class="btn danger" id="clearData">پاک کردن همه اطلاعات</button></div>
+</section>
+
+<section id="settings" class="view">
+<div class="hero"><div class="eyebrow">تنظیمات</div><h1>کنترل در دست توست.</h1><p>این اپ آفلاین طراحی شده و برای کارکرد اصلی به حساب کاربری نیاز ندارد.</p></div>
+<div class="card"><h2>قواعد G</h2><p class="muted small">حداکثر سه ثبت اختیاری در هر روز محلی. سهمیه روزانه به‌صورت خودکار با تغییر تاریخ بازنشانی می‌شود. پایان سهمیه مانع رها کردن چرخه نیست.</p><button class="btn secondary" id="installHelp">راهنمای نصب روی اندروید</button></div>
+<div class="card"><h2>یادداشت سلامت</h2><p class="muted small">G ابزار خودیاری و آموزش مهارت است، نه ابزار تشخیص یا درمان و جایگزین روان‌شناس نیست. برای OCD، درمان شناختی‌رفتاری با ERP زیر نظر متخصص از درمان‌های مؤثر است. در صورت تداوم اختلال خواب، تجربه‌های دیداری/شنیداری در بیداری کامل یا افت عملکرد، ارزیابی حرفه‌ای مهم است.</p></div>
+</section>
+<div class="footer">G — BREAK THE LOOP · اطلاعات روی دستگاه تو می‌ماند · نسخه 1.0</div>
+</div>
+
+<nav class="nav">
+<button class="active" data-view="home"><b>⌂</b>خانه</button><button data-view="erp"><b>◎</b>ERP</button><button data-view="plan"><b>▦</b>برنامه</button><button data-view="insights"><b>↗</b>گزارش</button><button data-view="settings"><b>⚙</b>تنظیمات</button>
+</nav>
+<script>
+const KEY='g_break_loop_v1';
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const fa=n=>new Intl.NumberFormat('fa-IR').format(n);
+const defaults=()=>({version:1,created:today(),lastDay:today(),gByDay:{},tasksByDay:{},planDone:{},activeDays:{},customPractice:'',customValue:''});
+let data=load();
+function load(){try{let x=JSON.parse(localStorage.getItem(KEY));return x&&x.version===1?x:defaults()}catch(e){return defaults()}}
+function save(){localStorage.setItem(KEY,JSON.stringify(data))}
+function dayIndex(){let start=new Date(data.created+'T12:00:00'),now=new Date(today()+'T12:00:00');return Math.max(1,Math.min(30,Math.floor((now-start)/86400000)+1))}
+function ensureDay(){let d=today();if(data.lastDay!==d)data.lastDay=d;if(!data.gByDay[d])data.gByDay[d]=0;if(!data.tasksByDay[d])data.tasksByDay[d]=[];save()}
+ensureDay();
+const taskDefs=[['عدم قطعیت را تحمل کردم','بدون پیدا کردن جواب قطعی به کارم برگشتم.'],['اطمینان‌خواهی نکردم','برای خنثی‌کردن نگرانی جواب تکراری نگرفتم.'],['بررسی تکراری نکردم','میل به بررسی دوباره را دنبال نکردم.'],['به کار ارزشمند برگشتم','درس، ورزش یا ارتباطم را ادامه دادم.'],['با فکر نجنگیدم','اجازه دادم فکر باشد و به آن پاسخ اجباری ندادم.']];
+const ex=[['شاید، شاید نه','وقتی ذهنت جواب قطعی می‌خواهد، جمله‌ای مثل «شاید بدانم، شاید ندانم» را بگو و به فعالیتت برگرد. هدف اثبات یا رد فکر نیست.','۳ تا ۵ دقیقه'],['تأخیر در پاسخ وسواسی','اگر میل به بررسی یا پرسیدن دوباره آمد، در یک موقعیت کم‌خطر و آشنا پاسخ اجباری را انجام نده و کار عادی را ادامه بده.','۵ دقیقه'],['بازگشت به ارزش‌ها','یک فعالیت معنادار انتخاب کن و حتی با حضور اضطراب آن را انجام بده؛ لازم نیست اول آرام شوی.','۱۰ تا ۱۵ دقیقه'],['پرهیز از خنثی‌سازی ذهنی','متوجه شو که ذهنت دارد خاطره را مرور یا تحلیل می‌کند. بدون سرکوب فکر، بحث را ادامه نده و توجه را به اکنون برگردان.','چند دقیقه'],['مواجهه ملایم با عدم قطعیت','یک تصمیم روزمره کم‌خطر را بدون گرفتن تأیید اضافه انجام بده. از موقعیت‌های پرخطر یا مواجهه شدید خودسرانه استفاده نکن.','یک موقعیت روزمره']];
+const plan=[
+['آشنایی با چرخه','فقط الگوی محرک، فکر، میل به اجبار و پاسخ را بشناس؛ وارد تحلیل محتوای ترسناک نشو.'],
+['شناخت اجبارها','رفتارهای آشکار و ذهنی مثل چک‌کردن، مرور، گوگل‌کردن و اطمینان‌خواهی را بشناس.'],
+['تمرین عدم قطعیت','یک بار در موقعیت کم‌خطر، جواب قطعی را دنبال نکن.'],
+['بازگشت به فعالیت','یک کار ارزشمند را با وجود اضطراب انجام بده.'],
+['کاهش اطمینان‌خواهی','یک پرسش تکراری برای آرام شدن را مطرح نکن.'],
+['توقف بررسی تکراری','در موقعیت عادی و امن، بررسی اضافه را انجام نده.'],
+['مرور هفته بدون قضاوت','به رفتارهای انتخابی نگاه کن؛ شدت اضطراب معیار موفقیت نیست.'],
+['ادامه تمرین عدم قطعیت','با یک ابهام روزمره کوچک کنار بیا.'],
+['مواجهه با میل به مرور','متوجه مرور ذهنی شو و بدون جنگیدن به فعالیت برگرد.'],
+['زمان‌بندی ارزشمند','برای یک فعالیت مهم ۱۵ دقیقه وقت بگذار، حتی با اضطراب.'],
+['تمرین نپرسیدن','از یک بار اطمینان‌خواهی اضافه صرف‌نظر کن.'],
+['توجه به اجبار پنهان','به دنبال جواب‌سازی ذهنی و مقایسه نشانه‌ها نرو.'],
+['مواجهه تدریجی','فقط یک تمرین کم‌خطر و متناسب با توان خود انتخاب کن.'],
+['پذیرش نوسان','اگر اضطراب بالا رفت، آن را شکست تلقی نکن.'],
+['مرور میانه مسیر','کدام پاسخ وسواسی کمتر فرمان می‌دهد؟ روی همان مهارت تمرکز کن.'],
+['ادامه فعالیت در حضور شک','کار روزمره را بدون انتظار برای حس اطمینان انجام بده.'],
+['کاهش جست‌وجوی اینترنتی','برای موضوع وسواسی جست‌وجوی اطمینان‌بخش نکن.'],
+['تمرین انعطاف','اگر برنامه کامل اجرا نشد، بدون جبران افراطی ادامه بده.'],
+['مواجهه با تصمیم کوچک','یک انتخاب کم‌خطر را بدون تأیید تکراری انجام بده.'],
+['توجه به ارزش‌ها','یک کار مهم را انتخاب کن و انجام بده.'],
+['مدیریت بازگشت چرخه','بازگشت فکر به معنی برگشت به نقطه صفر نیست.'],
+['مقاومت در برابر آیین ذهنی','بحث ذهنی با فکر را ادامه نده؛ به زمان حال برگرد.'],
+['مواجهه تدریجی دوم','تمرین مناسب را با درمانگر مرور کن یا یک مورد کم‌خطر انتخاب کن.'],
+['ساخت روتین','خواب، درس، حرکت و ارتباط اجتماعی را منظم‌تر کن.'],
+['تمرین بدون اپ','یک بار مهارت را بدون باز کردن اپ اجرا کن.'],
+['مرور موفقیت رفتاری','رفتارهای مفید را ثبت کن، نه تعداد افکار را.'],
+['برنامه روز سخت','برای روزهای سخت یک فعالیت کوچک و حمایتی آماده کن.'],
+['حفظ استقلال','اپ را ابزار کمکی بدان، نه چیزی که برای آرامش باید چک شود.'],
+['برنامه ادامه مسیر','مهارت‌هایی را که می‌خواهی ادامه بدهی انتخاب کن.'],
+['جمع‌بندی','پیشرفت یعنی زندگی در کنار عدم قطعیت؛ نه حذف کامل فکرها.']
+];
+function render(){
+ ensureDay();let d=today(),used=data.gByDay[d]||0,tasks=data.tasksByDay[d]||[];
+ document.getElementById('dateLabel').textContent=new Date().toLocaleDateString('fa-IR',{weekday:'long',month:'long',day:'numeric'});
+ document.getElementById('remaining').textContent=fa(3-used);
+ document.getElementById('slots').innerHTML=[0,1,2].map(i=>`<i class="slot ${i<used?'used':''}"></i>`).join('');
+ document.getElementById('gButton').disabled=used>=3;
+ document.getElementById('gButton').textContent=used>=3?'فرصت‌های امروز استفاده شده':'G — متوجه چرخه شدم';
+ document.getElementById('taskCount').textContent=fa(tasks.length)+'/۵';
+ document.getElementById('dayCount').textContent=fa(dayIndex());
+ document.getElementById('gTotal').textContent=fa(Object.values(data.gByDay).reduce((a,b)=>a+b,0));
+ document.getElementById('activeDays').textContent=fa(Object.keys(data.activeDays).length);
+ document.getElementById('dailyTasks').innerHTML=taskDefs.map((t,i)=>`<label class="task"><input type="checkbox" data-task="${i}" ${tasks.includes(i)?'checked':''}><div><strong>${t[0]}</strong><span>${t[1]}</span></div></label>`).join('');
+ document.getElementById('exerciseList').innerHTML=ex.map((e,i)=>`<div class="exercise"><div class="row"><h3>${i+1}. ${e[0]}</h3><span class="tag">${e[2]}</span></div><p>${e[1]}</p><button class="btn secondary" data-ex="${i}">شروع تمرین</button><div class="muted small hidden" id="exmsg${i}">تمرین را با سرعت مناسب خودت انجام بده. لازم نیست اضطراب را پایین بیاوری یا نتیجه را بررسی کنی.</div></div>`).join('');
+ let idx=dayIndex(),pct=Math.round(Object.keys(data.planDone).length/30*100);
+ document.getElementById('planPct').textContent=fa(pct)+'٪';document.getElementById('planBar').style.width=pct+'%';document.getElementById('planText').textContent='روز '+fa(idx)+' از ۳۰';
+ document.getElementById('planList').innerHTML=plan.map((p,i)=>`<label class="task"><input type="checkbox" data-plan="${i}" ${data.planDone[i]?'checked':''}><div><strong>روز ${fa(i+1)} — ${p[0]}</strong><span>${p[1]}</span></div></label>`).join('');
+ document.getElementById('insG').textContent=fa(Object.values(data.gByDay).reduce((a,b)=>a+b,0));document.getElementById('insDays').textContent=fa(Object.keys(data.activeDays).length);document.getElementById('insTasks').textContent=fa(Object.values(data.tasksByDay).reduce((a,b)=>a+b.length,0));document.getElementById('insPlan').textContent=fa(idx);
+}
+render();
+document.getElementById('gButton').addEventListener('click',()=>{let d=today();if((data.gByDay[d]||0)>=3)return;data.gByDay[d]=(data.gByDay[d]||0)+1;data.activeDays[d]=true;save();document.getElementById('gMessage').classList.remove('hidden');render()});
+document.getElementById('dailyTasks').addEventListener('change',e=>{if(!e.target.matches('[data-task]'))return;let d=today(),i=+e.target.dataset.task,arr=data.tasksByDay[d]||[];data.tasksByDay[d]=e.target.checked?[...new Set([...arr,i])]:arr.filter(x=>x!==i);if(data.tasksByDay[d].length)data.activeDays[d]=true;save();render()});
+document.getElementById('exerciseList').addEventListener('click',e=>{let b=e.target.closest('[data-ex]');if(!b)return;document.getElementById('exmsg'+b.dataset.ex).classList.toggle('hidden')});
+document.getElementById('planList').addEventListener('change',e=>{if(!e.target.matches('[data-plan]'))return;let i=e.target.dataset.plan;if(e.target.checked)data.planDone[i]=true;else delete data.planDone[i];save();render()});
+document.getElementById('savePractice').onclick=()=>{data.customValue=document.getElementById('myValue').value;data.customPractice=document.getElementById('myPractice').value;save();document.getElementById('practiceSaved').textContent='تمرین ذخیره شد.'};
+document.getElementById('exportData').onclick=()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='G-backup-'+today()+'.json';a.click();URL.revokeObjectURL(a.href)};
+document.getElementById('importFile').onchange=async e=>{try{let x=JSON.parse(await e.target.files[0].text());if(x.version!==1||!x.gByDay)throw 0;data=x;save();render();alert('پشتیبان بازیابی شد.')}catch(_){alert('فایل پشتیبان معتبر نیست.')}e.target.value=''};
+document.getElementById('clearData').onclick=()=>{if(confirm('همه اطلاعات ذخیره‌شده روی این دستگاه پاک شود؟ این کار قابل بازگشت نیست.')){data=defaults();save();render();alert('اطلاعات این اپ پاک شد.')}};
+document.getElementById('installHelp').onclick=()=>alert('در Chrome اندروید: منوی سه‌نقطه را باز کن و گزینه Install app یا Add to Home screen را بزن. برای نصب آفلاین اولیه، اپ باید یک بار از یک آدرس HTTPS باز شود.');
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.view').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.view).classList.add('active');window.scrollTo(0,0)});
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
